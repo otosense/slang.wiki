@@ -20,6 +20,7 @@ Piece of cake.
 # Frequent patterns
 
 Let's start with the obvious impulse to anyone who is old enough to have ever been called a "data miner": [Sequential pattern mining](https://en.wikipedia.org/wiki/Sequential_pattern_mining) or more precisely, with [n-gram](https://en.wikipedia.org/wiki/N-gram). 
+This impulse is in the right direction, but we need to be clear on what we'd want out of those techniques, and how these may be limited. 
 
 ... to be continued
 
